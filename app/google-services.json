@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "975948121922",
+    "firebase_url": "https://yusuf-2396a-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "yusuf-2396a",
+    "storage_bucket": "yusuf-2396a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:975948121922:android:3f6e7a05d976d7ceb3aadb",
+        "android_client_info": {
+          "package_name": "com.myusuf316"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDja2N8RmvCT2r7KfqUA1LD5oHX-OWlfEk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+	xmlns:android="http://schemas.android.com/apk/res/android"
+	xmlns:app="http://schemas.android.com/apk/res-auto"
+	android:id="@+id/cardTask"
+	android:layout_width="match_parent"
+	android:layout_height="wrap_content"
+	android:layout_marginBottom="12dp"
+	android:clickable="true"
+	android:focusable="true"
+	app:cardBackgroundColor="@android:color/white"
+	app:cardCornerRadius="16dp"
+	app:cardElevation="2dp"
+	app:strokeColor="#E0E0E0"
+	app:strokeWidth="1dp">
+
+	<LinearLayout
+		android:layout_width="match_parent"
+		android:layout_height="wrap_content"
+		android:orientation="horizontal"
+		android:padding="16dp">
+
+		<!-- Checkbox -->
+		<CheckBox
+			android:id="@+id/checkboxTask"
+			android:layout_width="wrap_content"
+			android:layout_height="wrap_content"
+			android:layout_gravity="center_vertical"
+			android:buttonTint="#5E35B1" />
+
+		<!-- Task Content -->
+		<LinearLayout
+			android:layout_width="0dp"
+			android:layout_height="wrap_content"
+			android:layout_marginStart="12dp"
+			android:layout_weight="1"
+			android:orientation="vertical">
+
+			<TextView
+				android:id="@+id/tvTitle"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:text="Judul Tugas"
+				android:textColor="#000000"
+				android:textSize="16sp"
+				android:textStyle="bold" />
+
+			<TextView
+				android:id="@+id/tvDescription"
+				android:layout_width="match_parent"
+				android:layout_height="wrap_content"
+				android:layout_marginTop="4dp"
+				android:text="Deskripsi tugas"
+				android:textColor="#666666"
+				android:textSize="14sp" />
+
+			<TextView
+				android:id="@+id/tvDeadline"
+				android:layout_width="wrap_content"
+				android:layout_height="wrap_content"
+				android:layout_marginTop="8dp"
+				android:background="#E8DEF8"
+				android:paddingStart="12dp"
+				android:paddingTop="4dp"
+				android:paddingEnd="12dp"
+				android:paddingBottom="4dp"
+				android:text="11/12/2025"
+				android:textColor="#5E35B1"
+				android:textSize="12sp"
+				android:textStyle="bold" />
+		</LinearLayout>
+
+		<!-- Delete Button -->
+		<ImageButton
+			android:id="@+id/btnDelete"
+			android:layout_width="40dp"
+			android:layout_height="40dp"
+			android:layout_gravity="center_vertical"
+			android:background="?attr/selectableItemBackgroundBorderless"
+			android:contentDescription="Delete"
+			android:src="@android:drawable/ic_menu_delete"
+			android:tint="#F44336" />
+	</LinearLayout>
+
+</com.google.android.material.card.MaterialCardView>
